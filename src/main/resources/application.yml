@@ -8,6 +8,11 @@ server:
 spring:
     application:
         name: spring-async
+    profiles:
+        active: dev
+    mvc:
+        servlet:
+            path: /api
 
 ## Custom application configuration ##
 application:

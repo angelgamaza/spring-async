@@ -65,11 +65,11 @@ java -jar target/spring-async-1.0.0.jar
 
 Once the application is running, you can inspect the API at:
 
-- http://localhost:8081/sakura/swagger-ui/index.html
+- http://localhost:8081/sakura/api/swagger-ui/index.html
 
 ## 📚 API Reference
 
-### `POST /sakura/v1/cards`
+### `POST /sakura/api/v1/cards`
 
 Retrieves a list of Sakura CardCaptor cards whose identifiers are included in the request body.
 
@@ -106,7 +106,7 @@ Example response:
 #### Usage Example
 
 ```bash
-curl -X POST "http://localhost:8081/sakura/v1/cards" \
+curl -X POST "http://localhost:8081/sakura/api/v1/cards" \
   -H "accept: application/json" \
   -H "Content-Type: application/json" \
   -d '["605657360292c80004437d59"]'
