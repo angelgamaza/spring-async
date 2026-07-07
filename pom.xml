@@ -18,7 +18,7 @@
     <artifactId>spring-async</artifactId>
     <version>1.0.0</version>
     <name>Spring Async</name>
-    <description>Example of the use of Spring Async with CompletableFuture.</description>
+    <description>A Spring Boot Project created in order to perform parallel REST API Calls using Spring and Java mechanisms.</description>
 
     <!-- Project properties -->
     <properties>
