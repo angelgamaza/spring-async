@@ -65,7 +65,7 @@ java -jar target/spring-async-1.0.0.jar
 
 Once the application is running, you can inspect the API at:
 
-- http://localhost:8081/sakura/api/swagger-ui/index.html
+- http://localhost:8080/sakura/api/swagger-ui/index.html
 
 ## 📚 API Reference
 
@@ -106,7 +106,7 @@ Example response:
 #### Usage Example
 
 ```bash
-curl -X POST "http://localhost:8081/sakura/api/v1/cards" \
+curl -X POST "http://localhost:8080/sakura/api/v1/cards" \
   -H "accept: application/json" \
   -H "Content-Type: application/json" \
   -d '["605657360292c80004437d59"]'
